@@ -19,19 +19,20 @@ function FrameBeam({ artwork, className }) {
   )
 }
 
-export default function AppShell({ children }) {
+export default function AppShell({ children, gate, transitioning }) {
   return (
     <div className="app-shell relative isolate overflow-hidden">
       <div className="app-shell__inner-lip absolute" aria-hidden="true" />
       <div className="app-shell__gasket absolute" aria-hidden="true" />
 
-      <main className="app-shell__viewport absolute overflow-hidden" aria-label="Focus City">
+      <main className="app-shell__viewport absolute overflow-hidden" aria-label="Focus City" inert={transitioning}>
         {children}
       </main>
 
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
         <div className="frame-rail frame-rail--left" style={{ '--rail-artwork': `url("${sideRails}")` }} />
         <div className="frame-rail frame-rail--right" style={{ '--rail-artwork': `url("${sideRails}")` }} />
+        {gate}
         <img className="frame-guide frame-guide--left" src={leftGuide} alt="" />
         <img className="frame-guide frame-guide--right" src={rightGuide} alt="" />
         <FrameBeam artwork={foregroundSill} className="frame-sill" />

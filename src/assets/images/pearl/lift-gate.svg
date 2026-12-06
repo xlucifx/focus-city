@@ -1,0 +1,104 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1216" height="770" viewBox="0 0 1216 770" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Lift gate">
+<rect width="1216" height="770" rx="36" fill="url(#paint0_linear_0_4)"/>
+<g id="Pressed metal seam">
+<path d="M0 168H260L302 190H914L956 168H1216V176H956L914 198H302L260 176H0V168Z" fill="url(#paint1_linear_0_4)"/>
+<mask id="stroke0_0_4" fill="white">
+<path d="M0 168H260L302 190H914L956 168H1216V176H956L914 198H302L260 176H0V168Z"/>
+</mask>
+<path d="M0 168H260L302 190H914L956 168H1216V176H956L914 198H302L260 176H0V168Z" stroke-width="2.5" stroke="#6E828A" mask="url(#stroke0_0_4)"/>
+</g>
+<g id="Pressed metal seam_2">
+<path d="M0 310H260L302 332H914L956 310H1216V318H956L914 340H302L260 318H0V310Z" fill="url(#paint2_linear_0_4)"/>
+<mask id="stroke1_0_4" fill="white">
+<path d="M0 310H260L302 332H914L956 310H1216V318H956L914 340H302L260 318H0V310Z"/>
+</mask>
+<path d="M0 310H260L302 332H914L956 310H1216V318H956L914 340H302L260 318H0V310Z" stroke-width="2.5" stroke="#6E828A" mask="url(#stroke1_0_4)"/>
+</g>
+<g id="Pressed metal seam_3">
+<path d="M0 452H260L302 474H914L956 452H1216V460H956L914 482H302L260 460H0V452Z" fill="url(#paint3_linear_0_4)"/>
+<mask id="stroke2_0_4" fill="white">
+<path d="M0 452H260L302 474H914L956 452H1216V460H956L914 482H302L260 460H0V452Z"/>
+</mask>
+<path d="M0 452H260L302 474H914L956 452H1216V460H956L914 482H302L260 460H0V452Z" stroke-width="2.5" stroke="#6E828A" mask="url(#stroke2_0_4)"/>
+</g>
+<rect id="Flush fastener" x="26.3" y="621.3" width="65.4" height="4.4" rx="2.2" fill="#6E828C" stroke-width="0.6" stroke="#91E1E1"/>
+<rect id="Flush fastener_2" x="26.3" y="700.3" width="65.4" height="4.4" rx="2.2" fill="#6E828C" stroke-width="0.6" stroke="#91E1E1"/>
+<rect id="Flush fastener_3" x="1119.3" y="605.3" width="65.4" height="4.4" rx="2.2" fill="#6E828C" stroke-width="0.6" stroke="#91E1E1"/>
+<rect id="Flush fastener_4" x="1119.3" y="700.3" width="65.4" height="4.4" rx="2.2" fill="#6E828C" stroke-width="0.6" stroke="#91E1E1"/>
+<rect id="Gate fastener" x="299" y="486" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Gate fastener_2" x="299" y="344" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Gate fastener_3" x="299" y="201" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Gate fastener_4" x="258" y="465" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Gate fastener_5" x="258" y="323" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Gate fastener_6" x="258" y="180" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Gate fastener_7" x="912" y="486" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Gate fastener_8" x="912" y="344" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Gate fastener_9" x="912" y="201" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Gate fastener_10" x="954" y="465" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Gate fastener_11" x="954" y="323" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Gate fastener_12" x="954" y="180" width="5" height="5" rx="2.5" fill="#293B42"/>
+<g id="Gate light strip" filter="url(#filter0_d_0_4)">
+<rect x="350" y="193" width="516" height="2" rx="1" fill="#91E1E1"/>
+</g>
+<g id="Gate light strip_2" filter="url(#filter1_d_0_4)">
+<rect x="350" y="335" width="516" height="2" rx="1" fill="#91E1E1"/>
+</g>
+<g id="Gate light strip_3" filter="url(#filter2_d_0_4)">
+<rect x="350" y="477" width="516" height="2" rx="1" fill="#91E1E1"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_4" x="345" y="188" width="526" height="12" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.368627 0 0 0 0 0.8 0 0 0 0 0.8 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_4"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_4" result="shape"/>
+</filter>
+<filter id="filter1_d_0_4" x="345" y="330" width="526" height="12" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.368627 0 0 0 0 0.8 0 0 0 0 0.8 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_4"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_4" result="shape"/>
+</filter>
+<filter id="filter2_d_0_4" x="345" y="472" width="526" height="12" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.368627 0 0 0 0 0.8 0 0 0 0 0.8 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_4"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_4" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_4" x1="608" y1="0" x2="608" y2="770" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.333333" stop-color="#CBD6D9"/>
+<stop offset="0.666667" stop-color="#F6F9F9"/>
+<stop offset="1" stop-color="#9DAEB5"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_4" x1="608" y1="168" x2="608" y2="198" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.333333" stop-color="#CBD6D9"/>
+<stop offset="0.666667" stop-color="#F6F9F9"/>
+<stop offset="1" stop-color="#9DAEB5"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_4" x1="608" y1="310" x2="608" y2="340" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.333333" stop-color="#CBD6D9"/>
+<stop offset="0.666667" stop-color="#F6F9F9"/>
+<stop offset="1" stop-color="#9DAEB5"/>
+</linearGradient>
+<linearGradient id="paint3_linear_0_4" x1="608" y1="452" x2="608" y2="482" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.333333" stop-color="#CBD6D9"/>
+<stop offset="0.666667" stop-color="#F6F9F9"/>
+<stop offset="1" stop-color="#9DAEB5"/>
+</linearGradient>
+</defs>
+</svg>

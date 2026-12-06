@@ -1,0 +1,22 @@
+.lift-gate {
+  inset: calc(29 * var(--frame-unit)) calc(32 * var(--frame-unit)) var(--frame-unit);
+  border: 1px solid transparent;
+  border-radius: calc(36 * var(--frame-unit));
+  background: var(--pearl-brushed-metal);
+  /* The nine slices stretch only the straight light strips and the plain panel below them. */
+  border-image: var(--gate-artwork) 500 370 190 370 fill /
+    calc(500 * var(--frame-unit)) calc(370 * var(--frame-unit))
+    calc(190 * var(--frame-unit)) calc(370 * var(--frame-unit)) stretch;
+  transform: translateY(calc(100% + 6 * var(--frame-unit)));
+  transition: transform 320ms ease-in-out;
+}
+
+.lift-gate:is([data-phase='closing'], [data-phase='closed']) {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lift-gate {
+    transition: none;
+  }
+}
