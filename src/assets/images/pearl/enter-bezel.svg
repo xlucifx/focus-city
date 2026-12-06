@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="192" height="50" viewBox="0 0 192 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Enter the city &#226;&#128;&#162; bezel" d="M16 1H181C187.667 1 191 4.33333 191 11V33L179 46C177 48 174.333 49 171 49H10C4 49 1 46 1 40V18C1 16 2 14 4 12L16 1Z" fill="url(#paint0_linear_0_6)" stroke-width="2" stroke="#6E828A"/>
+<defs>
+<linearGradient id="paint0_linear_0_6" x1="96" y1="1" x2="96" y2="49" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.333333" stop-color="#CBD6D9"/>
+<stop offset="0.666667" stop-color="#F6F9F9"/>
+<stop offset="1" stop-color="#9DAEB5"/>
+</linearGradient>
+</defs>
+</svg>

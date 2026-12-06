@@ -1,9 +1,10 @@
 import AppShell from './components/AppShell.jsx'
+import WelcomeView from './views/WelcomeView.jsx'
 
 export default function App() {
   return (
     <AppShell>
-      <div className="size-full" aria-hidden="true" />
+      <WelcomeView />
     </AppShell>
   )
 }

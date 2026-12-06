@@ -1,0 +1,54 @@
+.mechanical-button {
+  width: calc(190 * var(--frame-unit));
+  height: calc(48 * var(--frame-unit));
+  border-radius: calc(8 * var(--frame-unit));
+  font: 600 calc(16 * var(--frame-unit)) / calc(21 * var(--frame-unit)) var(--pearl-font);
+  color: var(--pearl-text);
+}
+
+/* Preserve the Figma exports' effect bounds and scale each layer uniformly. */
+.mechanical-button__bezel,
+.mechanical-button__keycap,
+.mechanical-button__notch,
+.mechanical-button__label {
+  position: absolute;
+  max-width: none;
+}
+
+.mechanical-button__bezel {
+  inset: calc(-1 * var(--frame-unit));
+  width: calc(192 * var(--frame-unit));
+}
+
+.mechanical-button__keycap {
+  inset: calc(2 * var(--frame-unit));
+  width: calc(185 * var(--frame-unit));
+}
+
+.mechanical-button__notch {
+  top: calc(2.5 * var(--frame-unit));
+  left: calc(171.5 * var(--frame-unit));
+  width: calc(17 * var(--frame-unit));
+}
+
+.mechanical-button__label {
+  top: calc(14 * var(--frame-unit));
+  left: calc(18 * var(--frame-unit));
+  white-space: nowrap;
+}
+
+@media (hover: hover) {
+  .mechanical-button:hover .mechanical-button__face {
+    filter: brightness(1.05);
+  }
+}
+
+.mechanical-button:active .mechanical-button__face {
+  translate: 0 var(--frame-unit);
+  filter: brightness(0.96);
+}
+
+.mechanical-button:focus-visible {
+  outline: 2px solid var(--pearl-guide-light);
+  outline-offset: 3px;
+}

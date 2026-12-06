@@ -1,0 +1,11 @@
+.welcome-view {
+  /* The reference group is 11 pixels above the viewport centre. */
+  padding-bottom: calc(22 * var(--frame-unit));
+  gap: calc(29 * var(--frame-unit));
+}
+
+.welcome-view__title {
+  translate: calc(3.5 * var(--frame-unit)) 0;
+  font: 600 calc(62 * var(--frame-unit)) / calc(81 * var(--frame-unit)) var(--pearl-font);
+  color: var(--pearl-text-on-dark);
+}

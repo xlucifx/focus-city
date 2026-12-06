@@ -45,7 +45,7 @@ export default function AppShell({ children }) {
           <span className="frame-fasteners" />
           <span className="frame-collar-fasteners" />
         </div>
-        <h1 className="frame-wordmark absolute whitespace-nowrap">Focus City</h1>
+        <p className="frame-wordmark absolute whitespace-nowrap">Focus City</p>
       </header>
     </div>
   )
