@@ -1,0 +1,39 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="58" height="311" viewBox="0 0 58 311" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Pearl &#226;&#128;&#162; left guide">
+<g id="Side guide" filter="url(#filter0_d_0_79)">
+<path d="M2 1C16.6667 1 26.6667 7.66667 32 21L56 71V238L32 289C26.6667 301 16.6667 307 2 307V1Z" fill="url(#paint0_linear_0_79)" stroke-width="2" stroke="#6E828A"/>
+</g>
+<rect id="Inset runner" x="37" y="93" width="9" height="118" rx="4" fill="#383D40"/>
+<g id="Guide light" filter="url(#filter1_d_0_79)">
+<rect x="40" y="99" width="3" height="106" rx="1" fill="#91E1E1"/>
+</g>
+<rect id="Fastener" x="22" y="46" width="6" height="6" rx="3" fill="#71828B"/>
+<rect id="Fastener_2" x="22" y="261" width="6" height="6" rx="3" fill="#71828B"/>
+</g>
+<defs>
+<filter id="filter0_d_0_79" x="0" y="0" width="58" height="311" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.035 0 0 0 0 0.07 0 0 0 0 0.09 0 0 0 0.68 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_79"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_79" result="shape"/>
+</filter>
+<filter id="filter1_d_0_79" x="35" y="94" width="13" height="116" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.568627 0 0 0 0 0.882353 0 0 0 0 0.882353 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_79"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_79" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_79" x1="29" y1="1" x2="29" y2="307" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.333333" stop-color="#CBD6D9"/>
+<stop offset="0.666667" stop-color="#F6F9F9"/>
+<stop offset="1" stop-color="#9DAEB5"/>
+</linearGradient>
+</defs>
+</svg>

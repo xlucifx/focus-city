@@ -1,0 +1,231 @@
+.app-shell {
+  /* At 1280 × 800, one reference pixel is one CSS pixel. */
+  --frame-unit: clamp(0.85px, min(0.078125vw, 0.125dvh), 1.25px);
+  min-height: 100dvh;
+  background: var(--pearl-brushed-metal);
+}
+
+.app-shell__inner-lip {
+  inset: calc(18 * var(--frame-unit)) calc(21 * var(--frame-unit));
+  border-radius: calc(45 * var(--frame-unit));
+  background: var(--pearl-inner-lip);
+}
+
+.app-shell__gasket {
+  inset: calc(21 * var(--frame-unit)) calc(24 * var(--frame-unit));
+  border-radius: calc(42 * var(--frame-unit));
+  background: var(--pearl-gasket);
+}
+
+.app-shell__viewport {
+  inset: calc(29 * var(--frame-unit)) calc(32 * var(--frame-unit));
+  border-radius: calc(36 * var(--frame-unit));
+  background: var(--pearl-viewport-fill);
+}
+
+.frame-header {
+  height: calc(83 * var(--frame-unit));
+}
+
+.frame-beam {
+  --beam-height: calc(71 * var(--frame-unit));
+  --beam-end: calc(100 * var(--frame-unit));
+  position: absolute;
+  inset-inline: 0;
+  display: grid;
+  grid-template-columns: var(--beam-end) minmax(0, 1fr)
+    min(calc(680 * var(--frame-unit)), calc(100% - 2 * var(--beam-end)))
+    minmax(0, 1fr) var(--beam-end);
+  height: var(--beam-height);
+}
+
+.frame-beam__left,
+.frame-beam__centre,
+.frame-beam__right,
+.frame-beam__extension::before {
+  background-image: var(--beam-artwork);
+  background-repeat: no-repeat;
+  background-size: calc(1284 * var(--frame-unit)) var(--beam-height);
+}
+
+.frame-beam__left {
+  background-position: left calc(-2 * var(--frame-unit)) top;
+}
+
+.frame-beam__centre {
+  background-position: center top;
+}
+
+.frame-beam__right {
+  background-position: right calc(-2 * var(--frame-unit)) top;
+}
+
+/* Stretch only a straight strip of the SVG. A whole-pixel strip keeps its
+   painted width stable when the frame uses fractional scaling. */
+.frame-beam__extension {
+  container-type: inline-size;
+  overflow: hidden;
+}
+
+.frame-beam__extension::before {
+  content: '';
+  display: block;
+  width: 8px;
+  height: 100%;
+  background-position: left calc(var(--beam-sample) * var(--frame-unit)) top;
+  scale: calc(100cqw / 8px) 1;
+  transform-origin: left;
+}
+
+.frame-beam__extension--left {
+  --beam-sample: -162;
+}
+
+.frame-beam__extension--right {
+  --beam-sample: -1122;
+}
+
+.frame-crown {
+  --beam-height: calc(67 * var(--frame-unit));
+  top: calc(9 * var(--frame-unit));
+}
+
+.frame-header-lip {
+  top: calc(-4 * var(--frame-unit));
+  scale: 1 -1;
+}
+
+.frame-sill {
+  bottom: calc(-4 * var(--frame-unit));
+}
+
+.frame-collar {
+  position: absolute;
+  top: calc(-1 * var(--frame-unit));
+  left: 50%;
+  width: calc(469.531 * var(--frame-unit));
+  max-width: none;
+  translate: -50% 0;
+}
+
+.frame-wordmark {
+  top: calc(12.5 * var(--frame-unit));
+  left: 50%;
+  translate: -50% 0;
+  font: 700 calc(46 * var(--frame-unit)) / calc(52 * var(--frame-unit)) var(--pearl-font);
+  color: transparent;
+  background: linear-gradient(180deg, #f9fbfe 0%, #cbd4df 43%, #f1f5fa 56%, #b1bfce 100%);
+  background-clip: text;
+  -webkit-text-stroke: calc(0.75 * var(--frame-unit)) #71828b;
+}
+
+.frame-fasteners,
+.frame-collar-fasteners {
+  position: absolute;
+  inset: 0;
+}
+
+.frame-fasteners::before,
+.frame-fasteners::after,
+.frame-collar-fasteners::before,
+.frame-collar-fasteners::after {
+  content: '';
+  position: absolute;
+  width: calc(5 * var(--frame-unit));
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.frame-fasteners::before,
+.frame-fasteners::after {
+  top: calc(16 * var(--frame-unit));
+  background: #293b42;
+}
+
+.frame-fasteners::before {
+  left: calc(78 * var(--frame-unit));
+  box-shadow: calc(50vw - 407 * var(--frame-unit)) 0 #293b42;
+}
+
+.frame-fasteners::after {
+  right: calc(78 * var(--frame-unit));
+  box-shadow: calc(407 * var(--frame-unit) - 50vw) 0 #293b42;
+}
+
+.frame-collar-fasteners::before,
+.frame-collar-fasteners::after {
+  top: calc(7 * var(--frame-unit));
+  border: calc(0.6 * var(--frame-unit)) solid var(--pearl-guide-light);
+  background: #6e828c;
+}
+
+.frame-collar-fasteners::before {
+  left: calc(50% - 206 * var(--frame-unit));
+  box-shadow: calc(95 * var(--frame-unit)) calc(65 * var(--frame-unit)) #6e828c;
+}
+
+.frame-collar-fasteners::after {
+  right: calc(50% - 207 * var(--frame-unit));
+  box-shadow: calc(-95 * var(--frame-unit)) calc(65 * var(--frame-unit)) #6e828c;
+}
+
+.frame-rail {
+  position: absolute;
+  inset-block: 0;
+  width: calc(82 * var(--frame-unit));
+  container-type: size;
+  overflow: hidden;
+}
+
+.frame-rail::before,
+.frame-rail::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  background-image: var(--rail-artwork);
+  background-repeat: no-repeat;
+  background-size: calc(1207 * var(--frame-unit)) calc(1685 * var(--frame-unit));
+  background-position: var(--rail-edge) top calc(var(--rail-source-y) * var(--frame-unit));
+}
+
+.frame-rail::before {
+  --rail-source-y: -272;
+  top: 0;
+  height: calc(760 * var(--frame-unit));
+}
+
+/* Keep the lower straight run visible when the viewport grows past the
+   reference crop. The source asset's off-screen return bend stays hidden. */
+.frame-rail::after {
+  --rail-source-y: -1032;
+  top: calc(760 * var(--frame-unit));
+  height: 8px;
+  scale: 1 max(0, calc((100cqh - 760 * var(--frame-unit)) / 8px));
+  transform-origin: top;
+}
+
+.frame-rail--left {
+  --rail-edge: left;
+  left: calc(36 * var(--frame-unit));
+}
+
+.frame-rail--right {
+  --rail-edge: right;
+  right: calc(37 * var(--frame-unit));
+}
+
+.frame-guide {
+  position: absolute;
+  top: 50%;
+  width: calc(58 * var(--frame-unit));
+  max-width: none;
+  translate: 0 calc(-50% - 0.5 * var(--frame-unit));
+}
+
+.frame-guide--left {
+  left: calc(-2 * var(--frame-unit));
+}
+
+.frame-guide--right {
+  right: calc(-2 * var(--frame-unit));
+}

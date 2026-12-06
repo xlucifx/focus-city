@@ -1,0 +1,32 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1284" height="71" viewBox="0 0 1284 71" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Pearl &#226;&#128;&#162; foreground sill">
+<rect id="Flush fastener" x="62.3" y="52.3" width="4.4" height="4.4" rx="2.2" fill="#6E828C" stroke-width="0.6" stroke="#91E1E1"/>
+<rect id="Flush fastener_2" x="219.3" y="52.3" width="4.4" height="4.4" rx="2.2" fill="#6E828C" stroke-width="0.6" stroke="#91E1E1"/>
+<rect id="Flush fastener_3" x="1050.3" y="52.3" width="4.4" height="4.4" rx="2.2" fill="#6E828C" stroke-width="0.6" stroke="#91E1E1"/>
+<rect id="Flush fastener_4" x="1217.3" y="52.3" width="4.4" height="4.4" rx="2.2" fill="#6E828C" stroke-width="0.6" stroke="#91E1E1"/>
+<g id="Foreground sill &#226;&#128;&#162; retaining lip" filter="url(#filter0_d_0_69)">
+<path d="M2 1H21C27 1 33.6667 5 41 13L55 26C59.6667 30.6667 67.6667 33 79 33H312C324.667 33 335.333 35 344 39L356 45H928L940 39C948.667 35 959.333 33 972 33H1205C1216.33 33 1224.33 30.6667 1229 26L1243 13C1250.33 5 1257 1 1263 1H1282V67H2V1Z" fill="url(#paint0_linear_0_69)" stroke-width="2" stroke="#6E828A"/>
+</g>
+<rect id="Sill fastener" x="80" y="48" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Sill fastener_2" x="315" y="48" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Sill fastener_3" x="963" y="48" width="5" height="5" rx="2.5" fill="#293B42"/>
+<rect id="Sill fastener_4" x="1199" y="48" width="5" height="5" rx="2.5" fill="#293B42"/>
+</g>
+<defs>
+<filter id="filter0_d_0_69" x="0" y="0" width="1284" height="71" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.035 0 0 0 0 0.07 0 0 0 0 0.09 0 0 0 0.68 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_69"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_69" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_69" x1="642" y1="1" x2="642" y2="67" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.333333" stop-color="#CBD6D9"/>
+<stop offset="0.666667" stop-color="#F6F9F9"/>
+<stop offset="1" stop-color="#9DAEB5"/>
+</linearGradient>
+</defs>
+</svg>

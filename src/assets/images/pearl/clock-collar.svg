@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="469.531" height="88" viewBox="0 0 469.531 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Clock &#226;&#128;&#162; stepped collar" filter="url(#filter0_d_0_95)">
+<path d="M4.76556 1H464.766C455.432 6.33333 448.099 12.6667 442.766 20L417.766 44C411.766 49.3333 404.099 52 394.766 52H378.766L359.766 74C354.432 80.6667 346.766 84 336.766 84H132.766C122.766 84 115.099 80.6667 109.766 74L90.7656 52H74.7656C65.4322 52 57.7656 49.3333 51.7656 44L26.7656 20C21.4322 12.6667 14.0989 6.33333 4.76556 1Z" fill="url(#paint0_linear_0_95)" stroke-width="2" stroke="#6E828A"/>
+</g>
+<defs>
+<filter id="filter0_d_0_95" x="-2.38419e-07" y="0" width="469.531" height="88" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.035 0 0 0 0 0.07 0 0 0 0 0.09 0 0 0 0.68 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_95"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_95" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_95" x1="234.766" y1="1" x2="234.766" y2="84" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.333333" stop-color="#CBD6D9"/>
+<stop offset="0.666667" stop-color="#F6F9F9"/>
+<stop offset="1" stop-color="#9DAEB5"/>
+</linearGradient>
+</defs>
+</svg>

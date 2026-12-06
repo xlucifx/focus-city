@@ -29,6 +29,8 @@ Data persistence, user progress tracking, and other additions will be evaluated 
 
 `App` is the application entry component. The proposed `AppShell` provides the shared mechanical housing across views, with `Header`, `SideRails`, and `LiftGate` as potential structural components.
 
+The housing adapts to the full browser viewport. The header and sill extend horizontally, the side rails extend vertically, and the illuminated guides stay centred on their sides. Native CSS keeps corners, fasteners, and lighting details proportional with limited uniform scaling. The city map and location panoramas render independently inside the housing.
+
 | Area | Candidate components |
 | --- | --- |
 | Views | `WelcomeView`, `CityMapView`, `LocationView` |
