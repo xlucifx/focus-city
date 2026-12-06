@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8" height="71" viewBox="0 0 8 71" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="1" x2="0" y2="67" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset=".333333" stop-color="#cbd6d9"/>
+      <stop offset=".666667" stop-color="#f6f9f9"/>
+      <stop offset="1" stop-color="#9daeb5"/>
+    </linearGradient>
+    <filter id="shadow" x="-4" y="0" width="16" height="71" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="2" stdDeviation=".5" flood-color="#091217" flood-opacity=".68"/>
+    </filter>
+  </defs>
+  <path d="M-4 33H12V67H-4Z" fill="url(#metal)" stroke="#6e828a" stroke-width="2" filter="url(#shadow)"/>
+</svg>

@@ -41,8 +41,7 @@
 
 .frame-beam__left,
 .frame-beam__centre,
-.frame-beam__right,
-.frame-beam__extension::before {
+.frame-beam__right {
   background-image: var(--beam-artwork);
   background-repeat: no-repeat;
   background-size: calc(1284 * var(--frame-unit)) var(--beam-height);
@@ -60,29 +59,11 @@
   background-position: right calc(-2 * var(--frame-unit)) top;
 }
 
-/* Stretch only a straight strip of the SVG. A whole-pixel strip keeps its
-   painted width stable when the frame uses fractional scaling. */
+/* Repeat the straight cross-section without transforming the extension track. */
 .frame-beam__extension {
-  container-type: inline-size;
-  overflow: hidden;
-}
-
-.frame-beam__extension::before {
-  content: '';
-  display: block;
-  width: 8px;
-  height: 100%;
-  background-position: left calc(var(--beam-sample) * var(--frame-unit)) top;
-  scale: calc(100cqw / 8px) 1;
-  transform-origin: left;
-}
-
-.frame-beam__extension--left {
-  --beam-sample: -162;
-}
-
-.frame-beam__extension--right {
-  --beam-sample: -1122;
+  background-image: var(--beam-strip);
+  background-repeat: repeat-x;
+  background-size: calc(8 * var(--frame-unit)) var(--beam-height);
 }
 
 .frame-crown {

@@ -1,19 +1,24 @@
 import clockCollar from '../assets/images/pearl/clock-collar.svg'
 import crownRail from '../assets/images/pearl/crown-rail.svg'
+import crownStrip from '../assets/images/pearl/crown-strip.svg'
 import foregroundSill from '../assets/images/pearl/foreground-sill.svg'
 import headerLip from '../assets/images/pearl/header-lip.svg'
 import leftGuide from '../assets/images/pearl/left-guide.svg'
 import rightGuide from '../assets/images/pearl/right-guide.svg'
 import sideRails from '../assets/images/pearl/side-rails.svg'
+import sillStrip from '../assets/images/pearl/sill-strip.svg'
 import './AppShell.css'
 
-function FrameBeam({ artwork, className }) {
+function FrameBeam({ artwork, strip, className }) {
   return (
-    <div className={`frame-beam ${className}`} style={{ '--beam-artwork': `url("${artwork}")` }}>
+    <div
+      className={`frame-beam ${className}`}
+      style={{ '--beam-artwork': `url("${artwork}")`, '--beam-strip': `url("${strip}")` }}
+    >
       <span className="frame-beam__left" />
-      <span className="frame-beam__extension frame-beam__extension--left" />
+      <span className="frame-beam__extension" />
       <span className="frame-beam__centre" />
-      <span className="frame-beam__extension frame-beam__extension--right" />
+      <span className="frame-beam__extension" />
       <span className="frame-beam__right" />
     </div>
   )
@@ -35,13 +40,13 @@ export default function AppShell({ children, gate, transitioning }) {
         {gate}
         <img className="frame-guide frame-guide--left" src={leftGuide} alt="" />
         <img className="frame-guide frame-guide--right" src={rightGuide} alt="" />
-        <FrameBeam artwork={foregroundSill} className="frame-sill" />
+        <FrameBeam artwork={foregroundSill} strip={sillStrip} className="frame-sill" />
       </div>
 
       <header className="frame-header pointer-events-none absolute inset-x-0 top-0">
         <div aria-hidden="true">
-          <FrameBeam artwork={crownRail} className="frame-crown" />
-          <FrameBeam artwork={headerLip} className="frame-header-lip" />
+          <FrameBeam artwork={crownRail} strip={crownStrip} className="frame-crown" />
+          <FrameBeam artwork={headerLip} strip={sillStrip} className="frame-header-lip" />
           <img className="frame-collar" src={clockCollar} alt="" />
           <span className="frame-fasteners" />
           <span className="frame-collar-fasteners" />

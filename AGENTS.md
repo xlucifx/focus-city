@@ -14,5 +14,6 @@ Read [PROJECT.md](PROJECT.md) for product scope and architecture and [ROADMAP.md
 
 - Use the Figma prototype linked in [PROJECT.md](PROJECT.md) as the visual reference. Review its actual frames and interactions before finalising the component hierarchy. Use 1280 × 800 px as the reference viewport.
 - Use Tailwind for standard styling and custom CSS for advanced effects. Preserve asset quality, accessibility, and responsive behaviour within the intended viewport range.
+- Verify interface changes in Chromium and Firefox. Resize the same open page from narrow to wide and back without reloading.
 - Preserve existing application behaviour unless the approved task calls for a change. Run `npm run lint` and `npm run build` to verify repository changes, and report any failures or configuration gaps.
 - Commit or push only with explicit approval.

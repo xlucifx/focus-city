@@ -1,6 +1,6 @@
 # Focus City implementation roadmap
 
-**Current stage** — 8.1 City map artwork integration. The approved lift gate transition opens the temporary City map.
+**Current stage** — 8.1 City map artwork integration. The temporary City map remains in use while the original artwork is pending.
 
 | Stage | Progress |
 | --- | --- |
@@ -23,3 +23,4 @@
 - `npm run lint` and `npm run build` passed against the current Vite starter.
 - Stage 7.2–7.3 passed lint, build, and the Git whitespace check. Chromium verification covered 1280 × 800, 1366 × 768, 1920 × 1080, and 3440 × 1440, including pointer and keyboard interaction.
 - Stage 7.4–7.5 passed lint, build, and the Git whitespace check. Chromium verified gate coverage at the same four sizes, along with keyboard focus, rapid activation, reduced motion, and canceled transitions.
+- Repeating SVG strips fixed the Firefox gaps in the header and sill. Verified live resizing and resizing during the gate transition in Chromium and Firefox.
