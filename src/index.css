@@ -3,6 +3,20 @@
 @import 'tailwindcss/utilities.css' layer(utilities);
 
 :root {
+  /* Shared Pearl styles from the Focus City reference frames. */
+  --pearl-font: 'Chakra Petch', sans-serif;
+  --pearl-text: #253239;
+  --pearl-text-on-dark: #eef5f4;
+  --pearl-porcelain: #edf1f1;
+  --pearl-inner-lip: #71828b;
+  --pearl-gasket: #111d25;
+  --pearl-guide-light: #91e1e1;
+  --pearl-steel-border: 2px solid #6e828a;
+  --pearl-cast-shadow: 0 2px 1px 0 #091217ad;
+  --pearl-brushed-metal: linear-gradient(180deg, #fff 0%, #cbd6d9 33.333%, #f6f9f9 66.667%, #9daeb5 100%);
+  --pearl-viewport-fill: linear-gradient(180deg, #182a38 0%, #334952 50%, #1c2b37 100%);
+
+  /* Vite starter styles. */
   --text: #6b6375;
   --text-h: #08060d;
   --bg: #fff;
